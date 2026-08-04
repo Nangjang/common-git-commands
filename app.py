@@ -36,3 +36,16 @@ st.markdown('''
 > E.g. git clone https://xxx.git
 
 ''')
+
+st.header('Make a Change')
+st.write('Add a file to staging')
+st.code('git add <file>')
+st.write('Eg. If there is any file named - app.py in you project folder')
+st.code('git add app.py')
+st.write('Stage all files - . will add all files in the project folder to stage')
+st.code('git add .')
+st.write('Commit all staged files to git')
+st.code('git commit -m "commit message"')
+st.write('-m to give any message along with commit')
+st.write('Add all changes made to tracked files & commit')
+st.code('git commit -am "commit message"')
